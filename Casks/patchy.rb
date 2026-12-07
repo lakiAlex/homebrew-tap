@@ -1,6 +1,6 @@
 cask "patchy" do
-  version "1.0.5"
-  sha256 "d117491124b162db39959757f9099a7d0519b4db0cd295c499c31d9d3ad6f2d4"
+  version "1.0.6"
+  sha256 "2dd938cdaef88f054344436ffc8eda3b14a2d0f2f277310d690658df3a61735e"
 
   url "https://github.com/lakiAlex/patchy/releases/download/v#{version}/Patchy_universal.app.tar.gz"
   name "Patchy"
