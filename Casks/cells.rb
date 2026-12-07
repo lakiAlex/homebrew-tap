@@ -1,6 +1,6 @@
 cask "cells" do
-  version "1.1.5"
-  sha256 "c0243ba45d70cd18c868045c0126a692a86c39a28c510fed12f1dd5ac6df90a0"
+  version "1.1.6"
+  sha256 "36669225c15ee2d28395e8c7600d47c501a2c295e3162f80182b461ef3344c07"
 
   url "https://github.com/lakiAlex/cells/releases/download/v#{version}/Cells_universal.app.tar.gz"
   name "Cells"
