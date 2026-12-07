@@ -1,6 +1,6 @@
 cask "dispatch" do
-  version "1.2.5"
-  sha256 "a2bbd7a4bab2f916e5771b671c2163c0d5c12021bedd82c3cfb7b37d24916707"
+  version "1.2.6"
+  sha256 "d48e977d54457b8ff48982e69fc5fb5ab59dfde813f210b53735a2b05aeb22e4"
 
   url "https://github.com/lakiAlex/dispatch/releases/download/v#{version}/Dispatch.SFTP_universal.app.tar.gz"
   name "Dispatch SFTP"
